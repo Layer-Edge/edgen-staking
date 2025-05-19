@@ -18,9 +18,9 @@ contract DeployLayerEdgeToken is Script {
         pure
         returns (string memory name, string memory symbol, uint256 totalSupply, address to)
     {
-        name = "LayerEdge";
-        symbol = "EDGEN";
+        name = "MockToken";
+        symbol = "MTK";
         totalSupply = 1000000000 * 10 ** 18;
-        to = 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266;
+        to = 0xa62162A652dE844510a694AE1F666930B3224CCA;
     }
 }

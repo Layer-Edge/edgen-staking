@@ -709,11 +709,11 @@ contract LayerEdgeStaking is
 
             _recordTierChange(userAddr, tier);
             _checkBoundariesAndRecord(false);
+            user.depositTime = block.timestamp;
         }
 
         // Update user balances
         user.balance += amount;
-        user.depositTime = block.timestamp;
         user.lastClaimTime = block.timestamp;
 
         // Update total staked
