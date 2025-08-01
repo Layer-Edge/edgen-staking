@@ -1,0 +1,19 @@
+{
+  "name": "fenwick-tree-reader",
+  "version": "1.0.0",
+  "description": "Script to read Fenwick tree data from LayerEdgeStaking contract storage",
+  "main": "readFenwickTree.js",
+  "scripts": {
+    "start": "node readFenwickTree.js",
+    "find-slot": "node readFenwickTree.js --find-slot",
+    "debug": "node readFenwickTree.js --debug",
+    "verbose": "node readFenwickTree.js --verbose",
+    "full": "node readFenwickTree.js --debug --verbose"
+  },
+  "dependencies": {
+    "ethers": "^5.7.2"
+  },
+  "keywords": ["ethereum", "storage", "fenwick-tree", "ethers"],
+  "author": "",
+  "license": "MIT"
+} 

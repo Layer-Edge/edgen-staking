@@ -10,3 +10,14 @@ broadcast/
 
 # Dotenv file
 .env
+node
+# Node modules
+node_modules/
+
+# Build files
+build/
+
+# Deployment files
+deployments/
+
+# Test files
